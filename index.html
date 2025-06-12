@@ -9,24 +9,37 @@
     <link rel="stylesheet" href="./static/assets/fontawesome-free-6.5.2-web/css/all.css">
     <link rel="stylesheet" href="./static/styles/mobile_layout.css">
     <link rel="stylesheet" href="./static/styles/navigation_components.css">
+    <link rel="stylesheet" href="./static/styles/animations.css">
     <script src="./static/scripts/script.js"></script>
+    <script src="./static/scripts/animation.js"></script>
     <!-- dependancies -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head> 
 <body>
+     <section class="form" id="app">
+        <span class="fa fa-close" onclick="cFlow()"></span>
+        <h2>Hey there! <br>Chat with us now, instant replies.</h2>
+        <div class="input">
+            <input type="text" >
+        </div>
+        <button>
+            <span class="fa-brands fa-whatsapp"></span>
+            Send Message
+        </button>
+     </section>
     <header>
-        <div class="logo">Swimm_ing</div>
+        <div class="logo">Nairobi <br> Swimming School</div>
         <div class="navigation">
             <a href="#" class="active">Home</a>
             <a href="#">About us</a>
             <a href="#">Swimming course</a>
             <a href="#">Pricing</a>
-            <a href="#" id="contact_btn">Contact us</a>
+            <a href="#" id="contact_btn"><span class="fa fa-phone"></span> &nbsp; Contact us</a>
         </div>
         <div class="openNav fa fa-bars-staggered"></div>
     </header>
     <section class="hero-section">
-        <img loading="lazy" src="./static/images/alexandr-podvalny-7kWD0Wnc59E-unsplash.jpg" alt="">
+        <img loading="lazy" src="./static/images/swimming-pool-top-view.jpg" alt="">
         <div class="container nav-overlay">
             <div class="sub_header">
                 <a href="#">News</a>
@@ -37,11 +50,14 @@
             <div class="slider">
                 <h2>Dive into excellence, confidence & Fun</h2>
                 <p>Learn to swim with Confidence!</p>
-                <button>Enroll Today</button>
+                <div class="button_container">
+                    <button><a href="#">Join 200+ happy customers <span class="fa fa-plus"></span></a></button>
+                    <button><a href="#">Schedule now <span class="fa fa-phone"></span></a></button>
+                </div>
             </div>
         </div>
     </section>
-    <section class="impact-stats">
+    <!-- <section class="impact-stats">
         <div class="stat">
             <h2>Swimming Pools</h2>
             <p>You learn to swim in summer. Find a partner swimming school in your area.</p>
@@ -57,24 +73,23 @@
             <p>You lear to swim in summer. Find a partner swimming school in your area.</p>
             <a href="#">Visit page</a>
         </div>
-    </section>
+    </section> -->
     <section class="about-section">
-                <h4><span class="fa fa-info"></span> About swimmer's Academy</h4>
-                <h2>Dive into a world of <span>learning</span> and <span>Fun</span> with expert guidance.</h2>
         <div class="container">
             <div class="about-row">
                 <div class="image-row">
-                    <img loading="eager"  src="./static/images/faride-araujo-R5TtYZUHhjw-unsplash.jpg" alt="">
-                    <img loading="eager" src="./static/images/raj-rana-ttzU0sZmkpA-unsplash.jpg" alt="">
+                    <img loading="eager"  src="./static/images/alexandr-podvalny-7kWD0Wnc59E-unsplash.jpg" alt="">
+                    <img loading="eager" src="./static/images/beautiful-luxury-hotel-swimming-pool-resort.jpg" alt="">
                 </div>
-                <img loading="eager" src="./static/images/thomas-park-QGdRrty4054-unsplash.jpg" alt="">
+                <img loading="eager" src="./static/images/beautiful-sky-orchid-water-outdoor.jpg" alt="">
                 <div class="about-overlay">
                     <img loading="lazy" src="./static/images/cute-girl-wearing-bikini.jpg" alt="">
                     <p>Lorem ipsum, dolor sit amet consectetur.</p>
                 </div>
             </div>
             <div class="about-row">
-                <p> At Swimmers Academy, we are dedicated to providing high-quality swimming instruction for all ages and skill levels. Our experienced instructors, state-of-the-art facilities, and proven teaching techniques ensure that every swimmer feels confident, safe, and ready to excel in the water.</p>
+                <h4><span class="fa fa-info"></span> About swimmer's Academy</h4>
+                <h2>Dive into a world of <span>learning</span> and <span>Fun</span> with expert guidance.</h2>
                 <div class="about-info">
                     <div class="info-label">
                         <h3>16+</h3>
@@ -85,6 +100,15 @@
                 <p>Whether you're a beginner or looking to refine your technique, we’ve got the perfect program for you.</p>
                 <button>Learn more</button>
             </div>
+        </div>
+    </section>
+    <section class="about">
+        <p> At Swimmers Academy, we are dedicated to providing high-quality swimming instruction for all ages and skill levels. Our experienced instructors, state-of-the-art facilities, and proven teaching techniques ensure that every swimmer feels confident, safe, and ready to excel in the water.</p>
+        <div class="image_container">
+            <img src="./static/images/swimming-pool-top-view.jpg" alt="">
+            <img src="./static/images/aerial-view-swimming-pool.jpg" alt="">
+            <img src="./static/images/beautiful-luxury-hotel-swimming-pool-resort.jpg" alt="">
+            <img src="./static/images/thomas-park-QGdRrty4054-unsplash.jpg" alt="">
         </div>
     </section>
     <section class="section-3">
@@ -102,10 +126,10 @@
                 </div>
                 <div class="card">
                     <div class="card-title">
-                        <span class="fa fa-lock"></span>
-                        <h2>State-of-The-Art Facilities</h2>
+                        <span class="fa fa-cloud"></span>
+                        <h2>Proven Techniques</h2>
                     </div>
-                    <p>Clean, safe pools with the latest training equipments.</p>
+                    <p>A structured carriculum designed for fast and effective learning.</p>
                 </div>
                 <div class="card">
                     <div class="card-title">
@@ -115,14 +139,7 @@
                     <p>From beginner to advance, we cater to all skill levels</p>
                 </div>
             </div>
-            <div class="container-fluid" id="fluid_two">
-                <div class="card">
-                    <div class="card-title">
-                        <span class="fa fa-cloud"></span>
-                        <h2>Proven Techniques</h2>
-                    </div>
-                    <p>A structured carriculum designed for fast and effective learning.</p>
-                </div>
+            <!-- <div class="container-fluid" id="fluid_two">
                 <div class="card">
                     <div class="card-title">
                         <span class="fa fa-lock"></span>
@@ -130,6 +147,27 @@
                     </div>
                     <p>Learning to swim should be fun, and we make sure it is!</p>
                 </div>
+                <div class="card">
+                    <div class="card-title">
+                        <span class="fa fa-lock"></span>
+                        <h2>State-of-The-Art Facilities</h2>
+                    </div>
+                    <p>Clean, safe pools with the latest training equipments.</p>
+                </div>
+            </div> -->
+            <button><a href="#">Sign up Today</a></button>
+        </div>
+    </section>
+    <section class="contain">
+        <div class="container contain_col">
+            <div class="contain_row">
+                <img src="./static/images/swimming-pool-top-view.jpg" alt="">
+            </div>
+            <div class="contain_row">
+                <h2>We have clean, heated pools</h2>
+                <p>At our swimming school we understand the importance of having a great practitioner teach you on on the skills of swimming. We have qualified dedicated instructors that will help you achieve your goals.</p>
+                <p>We understand the importance of having a great practitioner teach you on on the skills of swimming. We have qualified dedicated instructors.</p>
+                <button><a href="#">Schedule now <span class="fa fa-phone"></span></a></button>
             </div>
         </div>
     </section>
@@ -137,11 +175,11 @@
         <h4>Our Services</h4>
         <div class="service_heading">
             <h2>What we offer</h2>
-            <button>See all <span class="fa fa-arrow-right"></span></button>
+            <button>view all programs<span class="fa fa-arrow-right"></span></button>
         </div>
         <div class="container">
             <div class="service_box">
-                <img loading="lazy" src="./static/images/raj-rana-ttzU0sZmkpA-unsplash.jpg" alt="">
+                <img loading="lazy" src="./static/images/alexandr-podvalny-7kWD0Wnc59E-unsplash.jpg" alt="">
                 <div class="box_body">
                     <h3>Swimming Lessons for all ages</h3>
                     <p>Whether you're introducing your child to the water or perfecting your technique, we have the right program for you.</p>
@@ -174,7 +212,7 @@
             </div>
         </div>
     </section>
-    <section class="section">
+    <!-- <section class="section">
         <div class="container">
             <div class="section_cont">
                 <h5>More than Fun</h5>
@@ -197,6 +235,174 @@
             </div>
             <div class="section_cont">
                 <img src="./static/images/cute-girl-wearing-bikini.jpg" alt="">
+            </div>
+        </div>
+    </section> -->
+    <div class="testimonials">
+        <div class="test_title">
+            <h1>What our customers are saying.</h1>
+            <p>Hear from our happy swimmers.</p>
+        </div>
+        <div class="container">
+            <div class="test_slider">
+                <div class="testimonial_row mySlide fade">
+                    <div class="cont">
+                        <div class="testimonial_profile">
+                            <img src="./static/images/positive-woman-enjoys-water-sport-dressed-black-swimsuit-swimming-hat-goggles-points-free-space-advertises-accessories-diving-prepares-contest-sport-promotion-concept.jpg" alt="profile image">
+                            <span class="fa fa-quote-right"></span>
+                        </div>
+                        <div class="testimonial_body">
+                            <p>
+                                "My child went from being fearful of water to confidently swimming laps! The instructors are amazing!" – Mardeine
+                                "The training is thorough, professional, and fun. Highly recommended!"
+                            </p>
+                            <h4>- Deborah Mwangi</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial_row mySlide fade">
+                    <div class="cont">
+                        <div class="testimonial_profile">
+                            <img src="./static/images/faride-araujo-R5TtYZUHhjw-unsplash.jpg" alt="profile image">
+                            <span class="fa fa-quote-right"></span>
+                        </div>
+                        <div class="testimonial_body">
+                            <p>
+                                Being part ofthe Nairobi Swimming School has given me a sense of belonging. They have made my sports Family.."
+                            </p>
+                            <h4>- Anabelle Wanjiku.</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial_row mySlide fade">
+                    <div class="cont">
+                        <div class="testimonial_profile">
+                            <img src="./static/images/brian-matangelo--BUPaAMSOdE-unsplash.jpg" alt="profile image">
+                            <span class="fa fa-quote-right"></span>
+                        </div>
+                        <div class="testimonial_body">
+                            <p>
+                                "Learnig with nairobi swimming school has been the best thing for me this year!" – Mardeine
+                                "The training is thorough, professional, and fun."
+                            </p>
+                            <h4>- James Kiru</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="test_navigation">
+            <span class="fa fa-angle-left" onclick="plusSlides(-1)"></span>
+            <span class="fa fa-angle-right" onclick="plusSlides(1)"></span>
+        </div>
+    </div>
+    <section class="FAQ reveal">
+        <div class="FAQ-row">
+            <h1>Frequently Asked Questions</h1>
+        </div>
+        <div class="FAQ-row">
+            <div class="FAQ-card accordion-item">
+                <button class="accordion-header">What are the benefits of having an online presence ?<span class="fa fa-angle-down"></span></button>
+                <div class="accordion-content">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aspernatur necessitatibus id debitis facilis tenetur magnam dignissimos fugit officiis quisquam numquam? Eum sequi esse odio aliquam ducimus cupiditate eaque aliquid alias.</p>
+                </div>
+            </div>
+            <div class="FAQ-card accordion-item">
+                <button class="accordion-header">Does my business need a website?<span class="fa fa-angle-down"></span></button>
+                <div class="accordion-content">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aspernatur necessitatibus id debitis facilis tenetur magnam dignissimos fugit officiis quisquam numquam? Eum sequi esse odio aliquam ducimus cupiditate eaque aliquid alias.</p>
+                </div>
+            </div>
+            <div class="FAQ-card accordion-item">
+                <button class="accordion-header">How does an active social presence help my business growth ?<span class="fa fa-angle-down"></span></button>
+                <div class="accordion-content">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aspernatur necessitatibus id debitis facilis tenetur magnam dignissimos fugit officiis quisquam numquam? Eum sequi esse odio aliquam ducimus cupiditate eaque aliquid alias.</p>
+                </div>
+            </div>
+            <div class="FAQ-card accordion-item">
+                <button class="accordion-header">How do I register my business for the Glocode Inua Bizna Project ?<span class="fa fa-angle-down"></span></button>
+                <div class="accordion-content">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aspernatur necessitatibus id debitis facilis tenetur magnam dignissimos fugit officiis quisquam numquam? Eum sequi esse odio aliquam ducimus cupiditate eaque aliquid alias.</p>
+                </div>
+            </div>
+            <div class="FAQ-card accordion-item">
+                <button class="accordion-header">What are the profits of a custom business software ?<span class="fa fa-angle-down"></span></button>
+                <div class="accordion-content">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aspernatur necessitatibus id debitis facilis tenetur magnam dignissimos fugit officiis quisquam numquam? Eum sequi esse odio aliquam ducimus cupiditate eaque aliquid alias.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="news">
+        <div class="news_heading" style="width: 100%;">
+            <h1>Highlights</h1>
+            <button>Visit blog <span class="fa fa-arrow-right"></span></button>
+        </div>
+        <div class="container">
+            <div class="news_box">
+                <img src="./static/images/brian-matangelo--BUPaAMSOdE-unsplash.jpg" alt="">
+                <h4>February - Tuesday 23rd</h4>
+                <h2>Nairobi annual sports conference</h2>
+                <p>The nairobi sports association has partnered with several investors to bring...</p>
+            </div>
+            <div class="news_box">
+                <img src="./static/images/alexandr-podvalny-7kWD0Wnc59E-unsplash.jpg" alt="">
+                <h4>February - Tuesday 23rd</h4>
+                <h2>Nairobi annual sports conference</h2>
+                <p>The nairobi sports association has partnered with several investors to bring...</p>
+            </div>
+            <div class="news_box">
+                <img src="./static/images/raj-rana-ttzU0sZmkpA-unsplash.jpg" alt="">
+                <h4>January - Wednesday 20th</h4>
+                <h2>Why swimming knowledge is important</h2>
+                <p>Although most people might overlook the fact that having swimming knowledge is essential..</p>
+            </div>
+        </div>
+        <div class="test_navigation">
+            <span class="fa fa-angle-left" style="color: black; border-color: black;" onclick="plusSlides(-1)"></span>
+            <span class="fa fa-angle-right" style="color: black; border-color: black;" onclick="plusSlides(1)"></span>
+        </div>
+    </section>
+    <br>
+    <section class="contact">
+        <div class="container">
+            <div class="contact-row">
+                <form action="#" method="post">
+                    <input type="text" placeholder="Name">
+                    <input type="email" placeholder="Email">
+                    <input type="text" placeholder="Subject">
+                    <textarea name="email-message" placeholder="Message" cols="40" rows="5"></textarea>
+                    <input type="submit" value="Submit Message">
+                </form>
+            </div>
+            <div class="contact-row">
+                <h4>Get in Touch</h4>
+                <h2>Let's Start Your Swimming Journey!</h2>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Minima maxime voluptatem dolorem eos. Quaerat aspernatur odio consectetur quasi, architecto nostrum ut nemo, illum voluptatum non modi accusantium alias ullam inventore!</p>
+                <div class="icon-container">
+                    <div class="icon-col">
+                        <span class="fa fa-location"></span>
+                        <icon-body>
+                            <h2>Office location</h2>
+                            <p>Ji, Ryokuta15</p>
+                        </icon-body>
+                    </div>
+                    <div class="icon-col">
+                        <span class="fa fa-phone"></span>
+                        <icon-body>
+                            <h2>Emergency call</h2>
+                            <p>(+254) 712 345 678</p>
+                        </icon-body>
+                    </div>
+                </div>
+                <hr>
+                <h3>Follow us on social media</h3>
+                <div class="socials">
+                    <a href="#" class="social"><span class="fa-brands fa-instagram"></span> Instagram</a>
+                    <a href="#" class="social"><span class="fa-brands fa-twitter"></span> X</a>
+                    <a href="#" class="social"><span class="fa-brands fa-linkedin"></span> Linked In</a>
+                    <a href="#" class="social"><span class="fa-brands fa-youtube"></span> Youtube</a>
+                </div>
             </div>
         </div>
     </section>
