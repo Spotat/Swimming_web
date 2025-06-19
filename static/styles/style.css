@@ -1004,7 +1004,7 @@
     margin: auto;
     padding: 8rem 0;
     min-height: 100vh;
-    margin-bottom: 2rem;
+    /* margin-bottom: 2rem; */
 }
 .news_heading > h1 {
     font-size: 5vh;
@@ -1014,7 +1014,7 @@
     font-family: Roboto;
 }
 .news_heading {
-    display: none;
+    display: flex;
     align-items: center;
     justify-content: space-between;
 }
@@ -1242,7 +1242,7 @@ icon-body > p {
     overflow-x: hidden;
 }
 .FAQ-row:nth-child(2) {
-    margin-top: 5rem;
+    margin-top: 3rem;
     display: grid;
     grid-template-columns: 1fr;
     gap: 1rem;

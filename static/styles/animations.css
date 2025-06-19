@@ -2,12 +2,38 @@
   animation-name: fade;
   animation-duration: 3s;
 }
+.text_in_animation {
+  animation-name: overlayAnimation;
+  animation-duration: 3s;
+}
+.image_fade_animation {
+  animation-name: fade;
+  animation-duration: 3s;
+}
+.pop_animation {
+  animation-name: pop;
+  animation-duration: 3s;
+}
+
+h1, h2, h3, button {
+  animation-name: pop;
+  animation-duration: 1.6s;
+}
+h5, h6, p {
+  animation-name: overlayAnimation;
+  animation-duration: 1s;
+}
+img, video, h4 {
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
 
 
 @keyframes overlayAnimation {
     0% { 
         /* width: 60%;  */
-        transform:  translateX(100%); 
+        /* transform:  translateX(100%);  */
+        transform:  translateX(30%); 
     }
     100% { 
         width: 100%;
@@ -17,4 +43,14 @@
 @keyframes fade {
   from {opacity: .4} 
   to {opacity: 1}
+}
+@keyframes pop {
+  from {
+    transform: translateY(-20%);
+    opacity: 0.4;
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0%);
+  }
 }
