@@ -120,7 +120,7 @@
         justify-content: space-between;
         padding: 15px 10rem;
         margin: auto;
-        position: sticky;
+        /* position: sticky; */
         top: 0;
         z-index: 1000;
         background: white;
@@ -174,8 +174,8 @@
         object-fit: cover;
         object-position: center;
         /* filter: brightness(80%) sepia(30%); */
-        filter: brightness(70%);
-        transform: scaleX(-1);
+        filter: brightness(40%);
+        /* transform: scaleX(-1); */
     }
     .container {
         width: 70%;
@@ -230,7 +230,7 @@
         user-select: none;
     }
     .slider {
-        width: 55%;
+        width: 75%;
         display: grid;
         /* gap: 2em; */
         /* margin-top: 3.5em; */
@@ -239,7 +239,7 @@
         font-size: 8vh;
         /* line-height: normal; */
         color: var(--color-bg);
-        font-weight: 650;
+        font-weight: 700;
         font-feature-settings: "opsz" 70;
         letter-spacing: 1px;
         line-height: 1.3;
@@ -250,7 +250,7 @@
         width: 90%;
         font-size: 16px;
         /* color: var(--color-text); */
-        color: var(--color-bg);
+        color: var(--color-accent);
         font-family: 'Roboto';
         font-weight: 500;
         /* margin-top: 1rem; */
@@ -260,7 +260,7 @@
     display: flex;
     align-items: center;
     gap: var(--gap, 2rem);
-    margin-top: 2rem;
+    margin-top: 1rem;
 }
 .button_container button {
     padding: 15px 40px;
@@ -268,7 +268,7 @@
     margin-top: 2rem;
     background: #003366;
     cursor: pointer;
-    margin-top: 2rem;
+    /* margin-top: 2rem; */
 }
 .button_container > button:nth-child(2) {
     outline: 1px solid white;
@@ -284,9 +284,40 @@
     font-family: Roboto;
     text-wrap: nowrap;
 }
+
+.credits {
+    width: 100%;
+    padding: 2em 0;
+}
+.credits > .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: rgba(0, 0, 0, 0.24) 0 10px 20px;
+    padding: 1rem;
+    border-radius: 5px;
+}
+.credit:not(:nth-child(1)) {
+    /* border-left: 1px solid var(--color-primary); */
+    /* padding-left: 10px; */
+}
+.credit > h2 {
+    font-size: 25px;
+    font-family: Roboto;
+    font-weight: 700;
+    text-align: center;
+}
+.credit > p {
+    font-size: 14px;
+    font-family: Montserrat;
+    font-weight: 400;
+    color: var(--color-text);
+    text-transform: capitalize;
+    text-align: center;
+}
 /* about section */
 .about-section {
-    padding: 8rem 10rem;
+    padding: 5rem 10rem;
     display: grid;
     /* place-items: center; */
     min-height: 100vh;
@@ -315,7 +346,7 @@
     left: 50%;
     transform: translate(-50%, -50%);
     border-radius: 2px;
-    background: #dca848;
+    background: #96903c;
     display: flex;
     align-items: center;
     padding: 10px;
@@ -329,11 +360,14 @@
     object-fit: cover;
     object-position: 0 0;
     border-radius: 2px;
+    fill-opacity: var(--color-accent);
 }
 .about-overlay > p {
     font-size: 12px;
     font-family: Montserrat;
-    font-weight: 500;
+    font-weight: 400;
+    color: white;
+    text-transform: capitalize;
 }
 .image-row {
     width: 100%;
@@ -448,10 +482,10 @@
 .about {
     padding: 5rem 0;
     width: 100%;
-    margin-bottom: 5rem;
+    /* margin-bottom: 5rem; */
 }
 .image_container {
-    margin-top: 5rem;
+    margin-top: 3rem;
     width: 100%;
     padding: 0 2rem;
     display: grid;
@@ -484,7 +518,7 @@
 }
 .section-3 > .container {
     width: 100%;
-    padding: 8rem;
+    padding: 3rem 8rem;
     display: grid;
     place-items: center;
     backdrop-filter: brightness(60%);
@@ -579,7 +613,7 @@
 /* contain section */
 .contain {
     width: 100%;
-    padding: 8rem 0;
+    padding: 5rem 0;
     display: grid;
     place-items: center;
 }
@@ -618,6 +652,72 @@
 }
 .contain_row > button > a {
     text-decoration: none;
+    color: white;
+    font-size: 20px;
+    font-family: Roboto;
+}
+
+/* border section styles */
+.border_sec {
+    width: 100%;
+    height: 100%;
+    padding: 5rem 0;
+    background: linear-gradient(to bottom,white, #0c4d8e, #7bbbfce5, #58abff5e, white);
+}
+.border_sec > .container {
+    display: grid;
+    place-items: center;
+}
+.border_sec h2 {
+    font-family: Roboto;
+    font-size: 6vh;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    text-align: center;
+    text-transform: capitalize;
+    color: rgb(255, 255, 255);
+}
+.border_sec p {
+    width: 70%;
+    font-family: Roboto;
+    font-size: 16px;
+    margin-top: 1rem;
+    text-align: center;
+    color: white;
+    /* font-weight: 500; */
+}
+.video_sec {
+    width: 70%;
+    height: 50vh;
+    position: relative;
+    margin-top: 5rem;
+}
+.video_sec > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    filter: brightness(50%);
+}
+.video_sec > .play_btn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 10px 18px;
+    background: #003366;
+    color: white;
+    font-size: 20px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+.border_sec button {
+    padding: 15px 30px;
+    border: none;
+    margin-top: 2rem;
+    background: #003366;
+    cursor: pointer;
+    margin-top: 2rem;
     color: white;
     font-size: 20px;
     font-family: Roboto;
@@ -682,7 +782,7 @@
 
 /* services section */
 .services {
-    padding: 8rem 2rem;
+    padding: 3rem 2rem;
     width: 100%;
     margin: auto;
     min-height: 100vh;
@@ -698,7 +798,7 @@
     text-align: center;
     color: #ffa500;
 }
-.services > .container {
+.services > .container > .conta {
     width: 100%;
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -718,6 +818,14 @@
 .service_heading h2 {
     font-size: 5vh;
     text-transform: capitalize;
+    color: #333333;
+    font-weight: 500;
+    text-align: center;
+    font-family: Roboto;
+}
+.service_heading p {
+    width: 40%;
+    font-size: 17px;
     color: #333333;
     font-weight: 500;
     text-align: center;
@@ -817,11 +925,14 @@
     color: black;
     border: none;
 }
+.containment {
+    display: none;
+}
 /* section style */
 .section {
     width: 100%;
-    margin-top: 5em;
-    margin-bottom: 5em;
+    /* margin-top: 5em; */
+    /* margin-bottom: 5em; */
 }
 .section > .container {
     display: grid;
@@ -881,7 +992,7 @@
 .testimonials {
     width: 100%;
     height: 100%;
-    min-height: 100vh;
+    min-height: fit-content;
     display: grid;
     place-items: center;
     background: #003366;
@@ -1002,8 +1113,8 @@
     display: grid;
     width: 80%;
     margin: auto;
-    padding: 8rem 0;
-    min-height: 100vh;
+    padding: 3rem 0;
+    min-height: fit-content;
     /* margin-bottom: 2rem; */
 }
 .news_heading > h1 {
@@ -1033,7 +1144,7 @@
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 2rem;
-    margin-top: 5rem;
+    margin-top: 2rem;
 }
 .news_box {
     width: 100%;
@@ -1047,12 +1158,12 @@
     min-height: 30vh;
     height: 30vh;
      object-fit: cover;
-     filter: brightness(80%);
+     filter: brightness(80%) saturate(70%);
 }
 .news_box > h4 {
     width: 90%;
     font-family: Roboto;
-    font-size: 16px;
+    font-size: 14px;
     text-transform: uppercase;
     color: #333333;
     opacity: 90%;
@@ -1063,20 +1174,25 @@
 .news_box > h2 {
     width: 90%;
     font-family: Roboto;
-    font-size: 18px;
+    font-size: 16px;
     font-weight: 550;
     color: #003366;
     text-transform: uppercase;
     margin-top: 10px;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    line-height: 1.5;
+    max-height: calc(1.5em * 1);
 }
 .news_box > p {
     width: 90%;
     font-family: Roboto;
-    font-size: 16px;
+    font-size: 14px;
     font-weight: 450;
     color: var(--color-text);
     margin-top: 1rem;
-    margin-bottom: 2rem;
     --max-lines: 2;
     display: -webkit-box;
     text-overflow: ellipsis;
@@ -1085,6 +1201,14 @@
     overflow: hidden;
       line-height: 1.5; /* Adjusts line spacing */
       max-height: calc(1.5em * 3); /* Matches the line height for 3 lines */
+}
+.news_box > button {
+    margin-top: 1rem;
+    border: 1px solid #003366;
+    color: #003366;
+    padding: 10px;
+    margin-bottom: 1rem;
+    width: 90%;
 }
 .maps {
     width: 100%;

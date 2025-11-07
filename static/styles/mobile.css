@@ -15,9 +15,10 @@
         width: 90%;
     }
     .header {
-        grid-template-columns: repeat(2, 1fr);
+        /* grid-template-columns: repeat(2, 1fr); */
+        position: relative;
     }
-    #sideNav {
+    /* #sideNav {
         position: absolute;
         height: 100vh;
         min-height: 100%;
@@ -32,12 +33,15 @@
         background: white;
         flex-direction: column;
         z-index: 99;
-    }
+    } */
     .header > .openNav {
         display: block;
     }
     #sideNav > .navClose {
         display: block;
+        position: absolute;
+        top: 1rem;
+        right: 1rem;
     }
     .nav-links > a {
         color: black;
@@ -46,26 +50,14 @@
     .logo > h2 {
         font-size: 20px;
     }
-    .navbar {
-        display: none;
-        visibility: hidden;
-    }
-    .primary-nav {
-        display: none;
-        visibility: hidden;
-    }
-    .secondary-nav {
-        display: none;
-        visibility: hidden;
-    }
     .slider {
         width: 100%;
         margin-top: 3em;
     }
-    .slider > h2 {
+    /* .slider > h2 {
         font-size: 2.5em;
         font-weight: 600;
-    }
+    } */
     .slider > p {
         width: 100%;
     }

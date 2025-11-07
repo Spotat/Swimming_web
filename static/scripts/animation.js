@@ -1,28 +1,28 @@
-let slideIndex = 1;
-showSlides(slideIndex);
+let sliderIndex = 1;
+showSlides(sliderIndex);
 
 function plusSlides(n) {
-  showSlides(slideIndex += n);
+  showSlides(sliderIndex += n);
 }
 
 function currentSlide(n) {
-  showSlides(slideIndex = n);
+  showSlides(sliderIndex = n);
 }
 
-function autoSlide() {
-    plusSlides(1);
-    setTimeout(autoSlide, 3000);
-}
+// function autoSlide() {
+//     plusSlides(1);
+//     setTimeout(autoSlide, 3000);
+// }
 
 function showSlides(n) {
   let i;
   let slides = document.getElementsByClassName("mySlide");
   let dots = document.getElementsByClassName("dot");
   if (n > slides.length) {
-        slideIndex = 1;
+        sliderIndex = 1;
     }    
   if (n < 1) {
-        slideIndex = slides.length;
+        sliderIndex = slides.length;
     }
   for (i = 0; i < slides.length; i++) {
     slides[i].style.display = "none";  
@@ -30,8 +30,8 @@ function showSlides(n) {
   for (i = 0; i < dots.length; i++) {
     dots[i].className = dots[i].className.replace(" active", "");
   }
-  slides[slideIndex-1].style.display = "block";  
-  dots[slideIndex-1].className += " active";
+  slides[sliderIndex-1].style.display = "block";  
+  dots[sliderIndex-1].className += " active";
 }
 
 
@@ -39,3 +39,22 @@ function showSlides(n) {
 document.addEventListener('DOMContentLoaded', () => {
     autoSlide()
 }) 
+
+
+let currentIndex = 0;
+const slide = document.querySelector(".service_container");
+const totalSlides = document.querySelectorAll(".service_box").length;
+
+const showSlide = (slideIndex) => {
+    
+}
+const moveSlide = (index) => {
+    currentIndex += index;
+    showSlide(1)
+    slide.style.transform = `translateX(-${currentIndex * 80}%)`;
+}
+
+const autoSlide = () => {
+    moveSlide(1);
+    setTimeout(autoSlide, 3000)
+}
